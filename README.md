@@ -1,3 +1,5 @@
+
+
 \# Arduino Multi-Sensor Training Robot PCB – Four-Layer Design
 
 
@@ -10,15 +12,15 @@
 
 
 
-This project focuses on the design and development of a four-layer PCB for an Arduino-based multi-sensor training robot using \*\*Altium Designer\*\*.
+This project focuses on the design and development of a four-layer PCB for an Arduino-based Multi-Sensor Training Robot using Altium Designer.
 
 
 
-The PCB integrates the microcontroller interface, motor driver connections, sensor interfaces, communication peripherals, and supporting electronic circuits into a single hardware platform. The design is intended for robotics experimentation, embedded systems learning, and hardware prototyping.
+The PCB integrates the microcontroller interface, motor driver connections, sensor interfaces, communication peripherals, and supporting electronic circuits into a single hardware platform for robotics experimentation, embedded systems learning, and hardware prototyping.
 
 
 
-\## PCB Design
+\## PCB Design Gallery
 
 
 
@@ -30,7 +32,7 @@ The PCB integrates the microcontroller interface, motor driver connections, sens
 
 |:---:|:---:|
 
-| !\[Top Side PCB](Images/Top\_Layer\_PCB.png) | !\[Bottom Side PCB](Images/Bottom\_Layer\_PCB.png) |
+| !\[Top PCB View](Images/Top\_Layer\_PCB.png) | !\[Bottom PCB View](Images/Bottom\_Layer\_PCB.png) |
 
 
 
@@ -43,10 +45,6 @@ The PCB integrates the microcontroller interface, motor driver connections, sens
 
 
 \## Four-Layer PCB Routing
-
-
-
-The PCB uses four copper layers for component interconnection and routing.
 
 
 
@@ -70,35 +68,35 @@ The PCB uses four copper layers for component interconnection and routing.
 
 
 
-The design includes interfaces for the following functional blocks:
+| Functional Block | Components / Interfaces |
+
+|:---|:---|
+
+| Microcontroller | Arduino Nano |
+
+| Motor Control | Motor driver interface |
+
+| Wireless Communication | Bluetooth TX/RX |
+
+| Distance Measurement | Ultrasonic sensor interface |
+
+| Temperature Measurement | LM35 |
+
+| Light Detection | LDR |
+
+| Line Detection | Line sensor interface |
+
+| Infrared Reception | TSOP4838 |
+
+| Actuator Control | Servo motor interface |
+
+| User Feedback | LEDs and buzzer |
+
+| Communication | I2C (SCL and SDA) |
 
 
 
-\- \*\*Microcontroller:\*\* Arduino Nano
-
-\- \*\*Motor Control:\*\* Motor driver interface
-
-\- \*\*Wireless Communication:\*\* Bluetooth TX/RX
-
-\- \*\*Distance Measurement:\*\* Ultrasonic sensor interface
-
-\- \*\*Temperature Measurement:\*\* LM35
-
-\- \*\*Light Detection:\*\* LDR
-
-\- \*\*Line Detection:\*\* Line sensor interface
-
-\- \*\*Infrared Reception:\*\* TSOP4838
-
-\- \*\*Actuator Control:\*\* Servo motor interface
-
-\- \*\*User Feedback:\*\* LEDs and buzzer
-
-\- \*\*Communication:\*\* I2C (SCL and SDA)
-
-
-
-\## PCB Layer Stack
+\## Four-Layer PCB Stackup
 
 
 
@@ -126,25 +124,7 @@ The design includes interfaces for the following functional blocks:
 
 
 
-\## Project Files
-
-
-
-The repository contains:
-
-
-
-\- Altium Designer circuit and PCB design files.
-
-\- PCB schematic and layer visualizations.
-
-\- Four-layer PCB project documentation.
-
-\- PCB output reports.
-
-
-
-\## Documentation
+\## Project Documentation
 
 
 
@@ -152,25 +132,39 @@ The repository contains:
 
 \- \[PCB Output Reports (PDF)](Output%20Reports.PDF)
 
-\- \[Altium Designer Project Folder](Microntroller%20Circuit/)
+\- \[Altium Designer Project Files](Microntroller%20Circuit/)
 
 
 
-\## Learning Outcomes
+\## Key Learning Outcomes
 
 
 
 \- Electronic schematic design and circuit integration.
 
-\- Four-layer PCB design and routing.
+\- Four-layer PCB architecture and copper routing.
 
 \- Component placement and footprint management.
 
 \- Microcontroller and peripheral interfacing.
 
+\- Motor driver and sensor integration.
+
 \- PCB 3D visualization and design inspection.
 
-\- Hardware design documentation.
+
+
+\## Applications
+
+
+
+\- Robotics development and experimentation.
+
+\- Embedded systems training.
+
+\- Sensor interfacing and motor control.
+
+\- Hardware prototyping and PCB design education.
 
 
 
@@ -195,4 +189,6 @@ B.Tech – Electronics and Communication Engineering
 
 
 \*Designed using Altium Designer.\*
+
+
 
