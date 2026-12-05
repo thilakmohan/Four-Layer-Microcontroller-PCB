@@ -2,7 +2,7 @@
 
 
 
-\*\*PCB Design | Altium Designer | Four-Layer PCB | Arduino | Robotics | Embedded Systems\*\*
+\*\*PCB Design | Altium Designer | Four-Layer PCB | Embedded Systems | Robotics\*\*
 
 
 
@@ -10,19 +10,27 @@
 
 
 
-This project presents the design of a four-layer Arduino-based Multi-Sensor Training Robot PCB using Altium Designer. The board integrates microcontroller interfacing, motor control, sensor connectivity, communication peripherals, and supporting electronic circuits into a unified hardware platform for robotics experimentation and embedded systems development.
+This project focuses on the design and development of a four-layer PCB for an Arduino-based multi-sensor training robot using \*\*Altium Designer\*\*.
 
 
 
-\## PCB Design Gallery
+The PCB integrates the microcontroller interface, motor driver connections, sensor interfaces, communication peripherals, and supporting electronic circuits into a single hardware platform. The design is intended for robotics experimentation, embedded systems learning, and hardware prototyping.
 
 
 
-\### 3D PCB Visualization
+\## PCB Design
 
 
 
-\\<table> \\<tr> \\<th align="center">Top-Side View\\</th> \\<th align="center">Bottom-Side View\\</th> \\</tr> \\<tr> \\<td align="center">\\<img src="Images/Top\_Layer\_PCB.png" width="100%" alt="3D PCB Top View">\\</td> \\<td align="center">\\<img src="Images/Bottom\_Layer\_PCB.png" width="100%" alt="3D PCB Bottom View">\\</td> \\</tr> \\</table>
+\### 3D PCB Views
+
+
+
+| Top View | Bottom View |
+
+|:---:|:---:|
+
+| !\[Top Side PCB](Images/Top\_Layer\_PCB.png) | !\[Bottom Side PCB](Images/Bottom\_Layer\_PCB.png) |
 
 
 
@@ -30,7 +38,7 @@ This project presents the design of a four-layer Arduino-based Multi-Sensor Trai
 
 
 
-\\<p align="center"> \\<img src="Images/Schematic.png" width="100%" alt="Arduino Robot PCB Schematic"> \\</p>
+!\[Circuit Schematic](Images/Schematic.png)
 
 
 
@@ -38,157 +46,131 @@ This project presents the design of a four-layer Arduino-based Multi-Sensor Trai
 
 
 
-\\<table> \\<tr> \\<th align="center">Top Copper Layer\\</th> \\<th align="center">First Inner Layer\\</th> \\</tr> \\<tr> \\<td>\\<img src="Images/Top\_Layer.png" width="100%" alt="Top Copper Layer">\\</td> \\<td>\\<img src="Images/1st\_innerlayer.png" width="100%" alt="First Inner Layer">\\</td> \\</tr> \\<tr> \\<th align="center">Second Inner Layer\\</th> \\<th align="center">Bottom Copper Layer\\</th> \\</tr> \\<tr> \\<td>\\<img src="Images/2nd\_InnerLayer.png" width="100%" alt="Second Inner Layer">\\</td> \\<td>\\<img src="Images/Bottom\_layer.png" width="100%" alt="Bottom Copper Layer">\\</td> \\</tr> \\</table>
+The PCB uses four copper layers for component interconnection and routing.
 
 
 
-\## Hardware Architecture
+| Top Copper Layer | First Inner Layer |
 
+|:---:|:---:|
 
+| !\[Top Copper Layer](Images/Top\_Layer.png) | !\[First Inner Layer](Images/1st\_innerlayer.png) |
 
-| Functional Block       | Components / Interfaces                      |
 
-| :--------------------- | :------------------------------------------- |
 
-| Microcontroller        | Arduino Nano                                 |
+| Second Inner Layer | Bottom Copper Layer |
 
-| Motor Control          | L293D motor driver (as labeled in schematic) |
+|:---:|:---:|
 
-| Wireless Communication | Bluetooth TX/RX                              |
+| !\[Second Inner Layer](Images/2nd\_InnerLayer.png) | !\[Bottom Copper Layer](Images/Bottom\_layer.png) |
 
-| Distance Measurement   | Ultrasonic Trigger/Echo                      |
 
-| Temperature Sensing    | LM35                                         |
 
-| Light Sensing          | LDR                                          |
+\## Hardware and Interfaces
 
-| Line Detection         | Line sensor interfaces                       |
 
-| Infrared Interface     | TSOP4838 IR receiver                         |
 
-| Actuator Interface     | Servo motor                                  |
+The design includes interfaces for the following functional blocks:
 
-| User Feedback          | LEDs and buzzer                              |
 
-| Communication          | I2C (SCL/SDA)                                |
 
+\- \*\*Microcontroller:\*\* Arduino Nano
 
+\- \*\*Motor Control:\*\* Motor driver interface
 
-> \*\*Component verification:\*\* The schematic image labels the motor driver as L293D, while the downloaded project folder mentions L298D. Confirm the exact IC using the original Altium schematic and BOM.
+\- \*\*Wireless Communication:\*\* Bluetooth TX/RX
 
+\- \*\*Distance Measurement:\*\* Ultrasonic sensor interface
 
+\- \*\*Temperature Measurement:\*\* LM35
 
-\## Four-Layer PCB Architecture
+\- \*\*Light Detection:\*\* LDR
 
+\- \*\*Line Detection:\*\* Line sensor interface
 
+\- \*\*Infrared Reception:\*\* TSOP4838
 
-| Layer   | Description               |
+\- \*\*Actuator Control:\*\* Servo motor interface
 
-| :------ | :------------------------ |
+\- \*\*User Feedback:\*\* LEDs and buzzer
 
-| Layer 1 | Top copper routing        |
+\- \*\*Communication:\*\* I2C (SCL and SDA)
 
-| Layer 2 | First inner copper layer  |
 
-| Layer 3 | Second inner copper layer |
 
-| Layer 4 | Bottom copper routing     |
+\## PCB Layer Stack
 
 
 
-The design includes individual visualizations of all four copper layers and 3D views of both PCB sides.
+| Layer | Description |
 
+|:---|:---|
 
+| Layer 1 | Top copper |
 
-\## Design Tools
+| Layer 2 | Inner copper layer 1 |
 
+| Layer 3 | Inner copper layer 2 |
 
+| Layer 4 | Bottom copper |
 
-\- Altium Designer – Schematic capture and PCB layout.
 
-\- Altium 3D Visualization – Component placement and board inspection.
 
+\## Design Software
 
 
-\## Repository Structure
 
+\- \*\*Altium Designer\*\* – Schematic capture, component placement, PCB routing, and design development.
 
+\- \*\*Altium 3D Visualization\*\* – Three-dimensional PCB inspection.
 
-```text
 
-Four-Layer-Microcontroller-PCB/
 
-├── Images/
+\## Project Files
 
-│   ├── Schematic.png
 
-│   ├── Top\_Layer.png
 
-│   ├── 1st\_innerlayer.png
+The repository contains:
 
-│   ├── 2nd\_InnerLayer.png
 
-│   ├── Bottom\_layer.png
 
-│   ├── Top\_Layer\_PCB.png
+\- Altium Designer circuit and PCB design files.
 
-│   └── Bottom\_Layer\_PCB.png
+\- PCB schematic and layer visualizations.
 
-├── Microntroller Circuit/
+\- Four-layer PCB project documentation.
 
-│   └── Altium Designer project files
+\- PCB output reports.
 
-├── Arduino\_Robot\_Board\_PCB\_4Layer\_Project\_Document.pdf
 
-├── Output Reports.PDF
 
-└── README.md
+\## Documentation
 
-```
 
 
+\- \[PCB Project Documentation (PDF)](Arduino\_Robot\_Board\_PCB\_4Layer\_Project\_Document.pdf)
 
-\## Project Documentation
+\- \[PCB Output Reports (PDF)](Output%20Reports.PDF)
 
+\- \[Altium Designer Project Folder](Microntroller%20Circuit/)
 
 
-\- \[Four-Layer PCB Project Documentation](Arduino\_Robot\_Board\_PCB\_4Layer\_Project\_Document.pdf)
 
-\- \[PCB Output Reports](Output%20Reports.PDF)
+\## Learning Outcomes
 
-\- \[Altium Designer Project Files](Microntroller%20Circuit/)
 
 
+\- Electronic schematic design and circuit integration.
 
-\## Key Learning Outcomes
-
-
-
-\- Schematic capture and electronic circuit integration.
-
-\- Four-layer PCB architecture and copper routing.
+\- Four-layer PCB design and routing.
 
 \- Component placement and footprint management.
 
 \- Microcontroller and peripheral interfacing.
 
-\- Motor driver and sensor integration.
+\- PCB 3D visualization and design inspection.
 
-\- PCB visualization and design documentation.
-
-
-
-\## Applications
-
-
-
-\- Robotics development and experimentation.
-
-\- Embedded systems training.
-
-\- Sensor interfacing and motor control.
-
-\- Hardware prototyping and PCB design education.
+\- Hardware design documentation.
 
 
 
@@ -213,6 +195,4 @@ B.Tech – Electronics and Communication Engineering
 
 
 \*Designed using Altium Designer.\*
-
-
 
